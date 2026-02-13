@@ -266,6 +266,38 @@ layout: default
 </section>
 
 <!-- ============================================
+     Conferences Section
+     ============================================ -->
+<section id="conferences" class="section fade-in">
+  <h2 class="section-title">
+    <span class="title-icon"><i class="fas fa-chalkboard-teacher"></i></span>
+    <span class="lang-en">Conferences</span>
+    <span class="lang-zh" style="display:none;">学术会议</span>
+  </h2>
+  <div class="conference-list">
+    {% for conf in site.data.conferences %}
+    <div class="conference-item">
+      <div class="conference-year-badge">{{ conf.year }}</div>
+      <div class="conference-info">
+        <div class="conference-name">
+          <i class="{{ conf.icon }}" style="margin-right: 8px; color: var(--primary);"></i>
+          <span class="lang-en">{{ conf.name_en }}</span>
+          <span class="lang-zh" style="display:none;">{{ conf.name_zh }}</span>
+        </div>
+        {% if conf.location_en and conf.location_en != "" %}
+        <div class="conference-location">
+          <i class="fas fa-map-marker-alt" style="margin-right: 6px;"></i>
+          <span class="lang-en">{{ conf.location_en }}</span>
+          <span class="lang-zh" style="display:none;">{{ conf.location_zh }}</span>
+        </div>
+        {% endif %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<!-- ============================================
      Awards Section
      ============================================ -->
 <section id="awards" class="section fade-in">

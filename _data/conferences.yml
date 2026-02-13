@@ -1,0 +1,33 @@
+# Conference Presentations & Participation
+
+- name_en: "Association for Public Policy Analysis and Management (APPAM) Annual Fall Research Conference"
+  name_zh: "美国公共政策分析与管理学会（APPAM）年会"
+  year: 2025
+  location_en: "Washington, D.C., USA"
+  location_zh: "美国华盛顿特区"
+  type: "presentation"
+  icon: "fas fa-microphone-alt"
+
+- name_en: "Association for Public Policy Analysis and Management (APPAM) Annual Fall Research Conference"
+  name_zh: "美国公共政策分析与管理学会（APPAM）年会"
+  year: 2024
+  location_en: "Washington, D.C., USA"
+  location_zh: "美国华盛顿特区"
+  type: "presentation"
+  icon: "fas fa-microphone-alt"
+
+- name_en: "International Conference on China Policy Studies (ICCPS)"
+  name_zh: "中国政策研究国际会议（ICCPS）"
+  year: 2024
+  location_en: ""
+  location_zh: ""
+  type: "presentation"
+  icon: "fas fa-microphone-alt"
+
+- name_en: "Asia Pacific Public Policy Network (AP-PPN) Annual Conference"
+  name_zh: "亚太公共政策网络（AP-PPN）年会"
+  year: 2023
+  location_en: ""
+  location_zh: ""
+  type: "presentation"
+  icon: "fas fa-microphone-alt"
