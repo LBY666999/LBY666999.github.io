@@ -266,34 +266,6 @@ layout: default
 </section>
 
 <!-- ============================================
-     Teaching Section
-     ============================================ -->
-<section id="teaching" class="section fade-in">
-  <h2 class="section-title">
-    <span class="title-icon"><i class="fas fa-chalkboard-teacher"></i></span>
-    <span class="lang-en">Teaching</span>
-    <span class="lang-zh" style="display:none;">教学经历</span>
-  </h2>
-  <div class="teaching-list">
-    {% for course in site.data.teaching %}
-    <div class="teaching-item">
-      <div class="teaching-info">
-        <h3>
-          <span class="lang-en">{{ course.course_en }}</span>
-          <span class="lang-zh" style="display:none;">{{ course.course_zh }}</span>
-        </h3>
-        <p>
-          <span class="lang-en">{{ course.role_en }} · {{ course.institution_en }}</span>
-          <span class="lang-zh" style="display:none;">{{ course.role_zh }} · {{ course.institution_zh }}</span>
-        </p>
-      </div>
-      <span class="teaching-semester">{{ course.semester }}</span>
-    </div>
-    {% endfor %}
-  </div>
-</section>
-
-<!-- ============================================
      Awards Section
      ============================================ -->
 <section id="awards" class="section fade-in">

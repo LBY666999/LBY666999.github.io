@@ -9,7 +9,6 @@
   advisor_zh: "导师：赵静 长聘副教授"
   logo: ""
 
-
 - degree_en: "B.S. in Public Administration"
   degree_zh: "公共管理学学士"
   institution_en: "Beijing Normal University"
@@ -17,4 +16,22 @@
   year: "2020 - 2024"
   advisor_en: "Advisor: Prof. Zhou"
   advisor_zh: "导师：周小平 教授"
+  logo: ""
+
+- degree_en: "Minor in Economics"
+  degree_zh: "经济学辅修"
+  institution_en: "National School of Development, Peking University"
+  institution_zh: "北京大学国家发展研究院"
+  year: "2024 - Present"
+  advisor_en: ""
+  advisor_zh: ""
+  logo: ""
+
+- degree_en: "Minor in Education"
+  degree_zh: "教育学辅修"
+  institution_en: "Faculty of Education, Beijing Normal University"
+  institution_zh: "北京师范大学教育学部"
+  year: "2020 - 2024"
+  advisor_en: ""
+  advisor_zh: ""
   logo: ""
