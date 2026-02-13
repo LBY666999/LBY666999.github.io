@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>刘博研 | Academic Homepage</title>
+  <meta name="description" content="刘博研的学术主页 - 清华大学公共管理学院博士研究生">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Language Toggle -->
+  <button class="lang-toggle" id="langToggle" onclick="toggleLanguage()" title="Switch Language">
+    <i class="fas fa-globe" style="margin-right: 4px; font-size: 0.75rem;"></i>
+    <span id="langLabel">中文</span>
+  </button>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-inner">
+      <!-- Profile -->
+      <div class="profile">
+        <div class="avatar-wrapper">
+          <img src="assets/images/profile.jpg" alt="Boyan Liu" class="avatar" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect fill=%22%238b5cf6%22 width=%22100%22 height=%22100%22 rx=%2250%22/><text fill=%22white%22 font-size=%2236%22 x=%2250%25%22 y=%2255%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22Inter,sans-serif%22 font-weight=%22600%22>BL</text></svg>'">
+        </div>
+        <h1 class="name">
+          <span class="lang-en">Boyan Liu</span>
+          <span class="lang-zh" style="display:none;">刘博研</span>
+        </h1>
+        <p class="title-text">
+          <span class="lang-en">Ph.D. Student in Public Administration</span>
+          <span class="lang-zh" style="display:none;">公共管理学博士研究生</span>
+        </p>
+        <p class="affiliation">
+          <span class="lang-en">School of Public Policy and Management, Tsinghua University</span>
+          <span class="lang-zh" style="display:none;">清华大学公共管理学院</span>
+        </p>
+      </div>
+
+      <!-- Social Links -->
+      <div class="social-links">
+        <a href="mailto:liuboyan999@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="sidebar-nav">
+        <a href="#about" class="nav-link active" data-section="about">
+          <i class="fas fa-user"></i>
+          <span class="lang-en">About</span>
+          <span class="lang-zh" style="display:none;">关于我</span>
+        </a>
+        <a href="#news" class="nav-link" data-section="news">
+          <i class="fas fa-newspaper"></i>
+          <span class="lang-en">News</span>
+          <span class="lang-zh" style="display:none;">最新动态</span>
+        </a>
+        <a href="#publications" class="nav-link" data-section="publications">
+          <i class="fas fa-book"></i>
+          <span class="lang-en">Publications</span>
+          <span class="lang-zh" style="display:none;">发表论文</span>
+        </a>
+        <a href="#research" class="nav-link" data-section="research">
+          <i class="fas fa-flask"></i>
+          <span class="lang-en">Research</span>
+          <span class="lang-zh" style="display:none;">研究方向</span>
+        </a>
+        <a href="#education" class="nav-link" data-section="education">
+          <i class="fas fa-graduation-cap"></i>
+          <span class="lang-en">Education</span>
+          <span class="lang-zh" style="display:none;">教育经历</span>
+        </a>
+        <a href="#experience" class="nav-link" data-section="experience">
+          <i class="fas fa-briefcase"></i>
+          <span class="lang-en">Experience</span>
+          <span class="lang-zh" style="display:none;">工作经历</span>
+        </a>
+        <a href="#teaching" class="nav-link" data-section="teaching">
+          <i class="fas fa-chalkboard-teacher"></i>
+          <span class="lang-en">Teaching</span>
+          <span class="lang-zh" style="display:none;">教学经历</span>
+        </a>
+        <a href="#awards" class="nav-link" data-section="awards">
+          <i class="fas fa-award"></i>
+          <span class="lang-en">Awards</span>
+          <span class="lang-zh" style="display:none;">获奖荣誉</span>
+        </a>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- Mobile Header -->
+  <header class="mobile-header">
+    <button class="menu-toggle" id="menuToggle" onclick="toggleSidebar()">
+      <i class="fas fa-bars"></i>
+    </button>
+    <span class="mobile-title">
+      <span class="lang-en">Boyan Liu</span>
+      <span class="lang-zh" style="display:none;">刘博研</span>
+    </span>
+  </header>
+
+  <!-- Overlay for mobile menu -->
+  <div class="sidebar-overlay" id="sidebarOverlay" onclick="toggleSidebar()"></div>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- ============================================
+         About Section
+         ============================================ -->
+    <section id="about" class="section">
+      <h2 class="section-title">
+        <span class="title-icon"><i class="fas fa-user"></i></span>
+        <span class="lang-en">About Me</span>
+        <span class="lang-zh" style="display:none;">关于我</span>
+      </h2>
+      <div class="about-content">
+        <div class="lang-en">
+          <p>
+            I am a Ph.D. student in Public Administration at the
+            <strong>School of Public Policy and Management, Tsinghua University</strong>,
+            advised by <a href="#">Prof. Zhao Jing</a>. My research interests include
+            <strong>land policy</strong>, <strong>public policy analysis</strong>,
+            and <strong>policy process theory</strong>.
+          </p>
+          <p>
+            Previously, I received my B.S. degree in Public Administration from
+            <strong>Beijing Normal University</strong> in 2024, where I was advised by
+            <a href="#">Prof. Zhou Xiaoping</a>. I also served as a research intern at
+            the <strong>Ministry of Emergency Management</strong>, where I engaged in
+            international comparative studies on emergency management.
+          </p>
+          <p>
+            I am passionate about advancing evidence-based public governance and
+            improving policy effectiveness. Feel free to reach out if you are interested
+            in collaboration!
+          </p>
+        </div>
+        <div class="lang-zh" style="display:none;">
+          <p>
+            我是<strong>清华大学公共管理学院</strong>的博士研究生，
+            导师为<a href="#">赵静长聘副教授</a>。我的研究方向包括
+            <strong>土地政策</strong>、<strong>公共政策分析</strong>和<strong>政策过程理论</strong>。
+          </p>
+          <p>
+            此前，我于2024年在<strong>北京师范大学</strong>获得公共管理学学士学位，
+            导师为<a href="#">周小平教授</a>。我曾在<strong>应急管理部</strong>担任研究实习生，
+            从事应急管理国际比较研究。
+          </p>
+          <p>
+            我致力于推进循证公共治理，提升政策效能。
+            如果您对合作感兴趣，欢迎随时联系我！
+          </p>
+        </div>
+        <div class="about-highlights">
+          <span class="highlight-tag">
+            <span class="lang-en">Land Policy</span>
+            <span class="lang-zh" style="display:none;">土地政策</span>
+          </span>
+          <span class="highlight-tag">
+            <span class="lang-en">Public Policy</span>
+            <span class="lang-zh" style="display:none;">公共政策</span>
+          </span>
+          <span class="highlight-tag">
+            <span class="lang-en">Rural Governance</span>
+            <span class="lang-zh" style="display:none;">乡村治理</span>
+          </span>
+          <span class="highlight-tag">
+            <span class="lang-en">Policy Process</span>
+            <span class="lang-zh" style="display:none;">政策过程</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         News Section
+         ============================================ -->
+    <section id="news" class="section fade-in">
+      <h2 class="section-title">
+        <span class="title-icon"><i class="fas fa-newspaper"></i></span>
+        <span class="lang-en">News</span>
+        <span class="lang-zh" style="display:none;">最新动态</span>
+      </h2>
+      <ul class="news-list">
+        <li class="news-item">
+          <span class="news-date">2026-2</span>
+          <span class="news-content">
+            <span class="lang-en">Presented our research at the Economics Conference of the University of Manchester, UK</span>
+            <span class="lang-zh" style="display:none;">在英国曼彻斯特大学经济学会议上报告了我们的工作。</span>
+          </span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============================================
+         Publications Section
+         ============================================ -->
+    <section id="publications" class="section fade-in">
+      <h2 class="section-title">
+        <span class="title-icon"><i class="fas fa-book"></i></span>
+        <span class="lang-en">Publications</span>
+        <span class="lang-zh" style="display:none;">发表论文</span>
+      </h2>
+
+      <!-- Filters -->
+      <div class="pub-filters">
+        <button class="pub-filter active" onclick="filterPublications('all')">
+          <span class="lang-en">All</span>
+          <span class="lang-zh" style="display:none;">全部</span>
+        </button>
+        <button class="pub-filter" onclick="filterPublications('conference')">
+          <span class="lang-en">Conference</span>
+          <span class="lang-zh" style="display:none;">会议</span>
+        </button>
+        <button class="pub-filter" onclick="filterPublications('journal')">
+          <span class="lang-en">Journal</span>
+          <span class="lang-zh" style="display:none;">期刊</span>
+        </button>
+        <button class="pub-filter" onclick="filterPublications('preprint')">
+          <span class="lang-en">Preprint</span>
+          <span class="lang-zh" style="display:none;">预印本</span>
+        </button>
+      </div>
+
+      <!-- Publication List -->
+      <div class="pub-list">
+        <!-- 2025 -->
+        <div class="pub-item highlight" data-type="journal">
+          <span class="pub-year-badge">2025</span>
+          <span class="pub-type-badge journal">journal</span>
+          <h3 class="pub-title">
+            <span class="lang-en">How Can the Policy Implementation of Inefficient Construction Land Reduction in Shanghai Be Effective: A 'Decision-Implementation' Consensus Analysis Framework</span>
+            <span class="lang-zh" style="display:none;">上海市低效建设用地减量化政策执行何以有效——一个"决策—执行"共识分析框架</span>
+          </h3>
+          <p class="pub-authors">周小平, <strong>刘博研</strong>, 谷晓坤</p>
+          <p class="pub-venue">
+            <span class="lang-en">China Land Science, 2025, 39(05): 37-47+80</span>
+            <span class="lang-zh" style="display:none;">《中国土地科学》, 2025, 39(05): 37-47+80</span>
+          </p>
+          <div class="pub-links"></div>
+        </div>
+
+        <div class="pub-item" data-type="journal">
+          <span class="pub-year-badge">2025</span>
+          <span class="pub-type-badge journal">journal</span>
+          <h3 class="pub-title">
+            <span class="lang-en">Transformation Process and Dynamic Mechanism of Peri-urban Villages Based on Actor-Network Theory: A Case Study of Xiantan Village, Zhejiang Province</span>
+            <span class="lang-zh" style="display:none;">基于行动者网络理论的大城市周边乡村转型过程与动力机制——以浙江省仙潭村为例</span>
+          </h3>
+          <p class="pub-authors">周小平, 姬林, 谷晓坤, 等</p>
+          <p class="pub-venue">
+            <span class="lang-en">Areal Research and Development, 2025, 44(01): 151-157</span>
+            <span class="lang-zh" style="display:none;">《地域研究与开发》, 2025, 44(01): 151-157</span>
+          </p>
+          <div class="pub-links"></div>
+        </div>
+
+        <!-- 2024 -->
+        <div class="pub-item highlight" data-type="journal">
+          <span class="pub-year-badge">2024</span>
+          <span class="pub-type-badge journal">journal</span>
+          <h3 class="pub-title">
+            <span class="lang-en">How Does Comprehensive Land Consolidation Promote Urban-Rural Integration: A New Perspective Based on Urban-Rural Partnership</span>
+            <span class="lang-zh" style="display:none;">全域土地综合整治如何促进城乡融合——基于城乡合作伙伴关系新视角的思考</span>
+          </h3>
+          <p class="pub-authors">谷晓坤, <strong>刘博研</strong>, 甄奚, 等</p>
+          <p class="pub-venue">
+            <span class="lang-en">Modern Urban Research, 2024, (11): 24-31</span>
+            <span class="lang-zh" style="display:none;">《现代城市研究》, 2024, (11): 24-31</span>
+          </p>
+          <div class="pub-links"></div>
+        </div>
+
+        <!-- 2022 -->
+        <div class="pub-item highlight" data-type="journal">
+          <span class="pub-year-badge">2022</span>
+          <span class="pub-type-badge journal">journal</span>
+          <h3 class="pub-title">
+            <span class="lang-en">Influencing Mechanism and Governance Countermeasures of Idle Homestead Revitalization in Urban Suburbs: A Case Study of Three Typical Villages in the Yangtze River Delta Urban Agglomeration</span>
+            <span class="lang-zh" style="display:none;">城市周边闲置宅基地盘活利用影响机制及治理对策——基于长三角城市群三个典型乡村的案例分析</span>
+          </h3>
+          <p class="pub-authors">周小平, <strong>刘博研</strong>, 谷晓坤, 时怡纯, 赵格睿</p>
+          <p class="pub-venue">
+            <span class="lang-en">China Land Science, 2022, 36(10): 109-118</span>
+            <span class="lang-zh" style="display:none;">《中国土地科学》, 2022, 36(10): 109-118</span>
+          </p>
+          <div class="pub-links"></div>
+        </div>
+
+        <div class="pub-item highlight" data-type="journal">
+          <span class="pub-year-badge">2022</span>
+          <span class="pub-type-badge journal">journal</span>
+          <h3 class="pub-title">
+            <span class="lang-en">Governance of Inefficient Industrial Land Reduction in Shanghai Based on 'Context-Structure-Behavior-Outcome' Analysis</span>
+            <span class="lang-zh" style="display:none;">基于"情境—结构—行为—结果"分析的上海市低效工业用地减量化治理</span>
+          </h3>
+          <p class="pub-authors">谷晓坤, 周小平, <strong>刘博研</strong>, 等</p>
+          <p class="pub-venue">
+            <span class="lang-en">Journal of Natural Resources, 2022, 37(06): 1413-1424</span>
+            <span class="lang-zh" style="display:none;">《自然资源学报》, 2022, 37(06): 1413-1424</span>
+          </p>
+          <div class="pub-links"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         Research Section
+         ============================================ -->
+    <section id="research" class="section fade-in">
+      <h2 class="section-title">
+        <span class="title-icon"><i class="fas fa-flask"></i></span>
+        <span class="lang-en">Research</span>
+        <span class="lang-zh" style="display:none;">研究方向</span>
+      </h2>
+      <div class="research-grid">
+        <div class="research-card">
+          <div class="research-icon">
+            <i class="fas fa-map-marked-alt"></i>
+          </div>
+          <h3>
+            <span class="lang-en">Land Policy & Rural Governance</span>
+            <span class="lang-zh" style="display:none;">土地政策与乡村治理</span>
+          </h3>
+          <p>
+            <span class="lang-en">Exploring rural residential land redevelopment, suburban land use transformation, and governance strategies for idle homestead activation.</span>
+            <span class="lang-zh" style="display:none;">探索闲置宅基地盘活利用、城郊土地利用转型及其治理对策。</span>
+          </p>
+        </div>
+        <div class="research-card">
+          <div class="research-icon">
+            <i class="fas fa-balance-scale"></i>
+          </div>
+          <h3>
+            <span class="lang-en">Public Policy Analysis</span>
+            <span class="lang-zh" style="display:none;">公共政策分析</span>
+          </h3>
+          <p>
+            <span class="lang-en">Analyzing public policy formulation and implementation, with focus on evidence-based policy evaluation and governance innovation.</span>
+            <span class="lang-zh" style="display:none;">研究公共政策的制定与实施，聚焦于循证政策评估与治理创新。</span>
+          </p>
+        </div>
+        <div class="research-card">
+          <div class="research-icon">
+            <i class="fas fa-project-diagram"></i>
+          </div>
+          <h3>
+            <span class="lang-en">Policy Process Theory</span>
+            <span class="lang-zh" style="display:none;">政策过程理论</span>
+          </h3>
+          <p>
+            <span class="lang-en">Studying policy process theories with applications in social policy and land policy, focusing on agenda setting, policy formulation, decision-making, and implementation mechanisms.</span>
+            <span class="lang-zh" style="display:none;">研究政策过程理论及其在社会政策与土地政策领域的应用，聚焦于议程设置、政策制定、决策与执行机制。</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         Education Section
+         ============================================ -->
+    <section id="education" class="section fade-in">
+      <h2 class="section-title">
+        <span class="title-icon"><i class="fas fa-graduation-cap"></i></span>
+        <span class="lang-en">Education</span>
+        <span class="lang-zh" style="display:none;">教育经历</span>
+      </h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-year">2024 - Present</div>
+          <div class="timeline-title">
+            <span class="lang-en">Ph.D. in Public Administration</span>
+            <span class="lang-zh" style="display:none;">公共管理学博士</span>
+          </div>
+          <div class="timeline-subtitle">
+            <span class="lang-en">Tsinghua University</span>
+            <span class="lang-zh" style="display:none;">清华大学</span>
+          </div>
+          <div class="timeline-description">
+            <span class="lang-en">Advisor: Prof. Zhao</span>
+            <span class="lang-zh" style="display:none;">导师：赵静 长聘副教授</span>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2020 - 2024</div>
+          <div class="timeline-title">
+            <span class="lang-en">B.S. in Public Administration</span>
+            <span class="lang-zh" style="display:none;">公共管理学学士</span>
+          </div>
+          <div class="timeline-subtitle">
+            <span class="lang-en">Beijing Normal University</span>
+            <span class="lang-zh" style="display:none;">北京师范大学</span>
+          </div>
+          <div class="timeline-description">
+            <span class="lang-en">Advisor: Prof. Zhou</span>
+            <span class="lang-zh" style="display:none;">导师：周小平 教授</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         Experience Section
+         ============================================ -->
+    <section id="experience" class="section fade-in">
+      <h2 class="section-title">
+        <span class="title-icon"><i class="fas fa-briefcase"></i></span>
+        <span class="lang-en">Experience</span>
+        <span class="lang-zh" style="display:none;">工作经历</span>
+      </h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-year">2022 - 2023</div>
+          <div class="timeline-title">
+            <span class="lang-en">Research Intern</span>
+            <span class="lang-zh" style="display:none;">研究实习生</span>
+          </div>
+          <div class="timeline-subtitle">
+            <span class="lang-en">Ministry of Emergency Management</span>
+            <span class="lang-zh" style="display:none;">应急管理部</span>
+          </div>
+          <div class="timeline-description">
+            <span class="lang-en">Engaged in international comparative studies on emergency management</span>
+            <span class="lang-zh" style="display:none;">从事应急管理国际比较研究</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         Teaching Section
+         ============================================ -->
+    <section id="teaching" class="section fade-in">
+      <h2 class="section-title">
+        <span class="title-icon"><i class="fas fa-chalkboard-teacher"></i></span>
+        <span class="lang-en">Teaching</span>
+        <span class="lang-zh" style="display:none;">教学经历</span>
+      </h2>
+      <div class="teaching-list">
+        <div class="teaching-item">
+          <div class="teaching-info">
+            <h3>
+              <span class="lang-en">Introduction to Machine Learning</span>
+              <span class="lang-zh" style="display:none;">机器学习导论</span>
+            </h3>
+            <p>
+              <span class="lang-en">Teaching Assistant · University Name</span>
+              <span class="lang-zh" style="display:none;">助教 · 某某大学</span>
+            </p>
+          </div>
+          <span class="teaching-semester">Fall 2024</span>
+        </div>
+        <div class="teaching-item">
+          <div class="teaching-info">
+            <h3>
+              <span class="lang-en">Deep Learning</span>
+              <span class="lang-zh" style="display:none;">深度学习</span>
+            </h3>
+            <p>
+              <span class="lang-en">Teaching Assistant · University Name</span>
+              <span class="lang-zh" style="display:none;">助教 · 某某大学</span>
+            </p>
+          </div>
+          <span class="teaching-semester">Spring 2024</span>
+        </div>
+        <div class="teaching-item">
+          <div class="teaching-info">
+            <h3>
+              <span class="lang-en">Data Structures and Algorithms</span>
+              <span class="lang-zh" style="display:none;">数据结构与算法</span>
+            </h3>
+            <p>
+              <span class="lang-en">Teaching Assistant · Another University</span>
+              <span class="lang-zh" style="display:none;">助教 · 另一所大学</span>
+            </p>
+          </div>
+          <span class="teaching-semester">Fall 2022</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         Awards Section
+         ============================================ -->
+    <section id="awards" class="section fade-in">
+      <h2 class="section-title">
+        <span class="title-icon"><i class="fas fa-award"></i></span>
+        <span class="lang-en">Awards & Honors</span>
+        <span class="lang-zh" style="display:none;">获奖荣誉</span>
+      </h2>
+      <div class="awards-list">
+        <div class="award-item">
+          <div class="award-icon">
+            <i class="fas fa-trophy"></i>
+          </div>
+          <div class="award-info">
+            <div class="award-title">
+              <span class="lang-en">National Scholarship</span>
+              <span class="lang-zh" style="display:none;">国家奖学金</span>
+            </div>
+            <div class="award-org">
+              <span class="lang-en">Ministry of Education</span>
+              <span class="lang-zh" style="display:none;">教育部</span>
+            </div>
+          </div>
+          <span class="award-year">2025</span>
+        </div>
+        <div class="award-item">
+          <div class="award-icon">
+            <i class="fas fa-trophy"></i>
+          </div>
+          <div class="award-info">
+            <div class="award-title">
+              <span class="lang-en">Outstanding League Member</span>
+              <span class="lang-zh" style="display:none;">优秀团员</span>
+            </div>
+            <div class="award-org">
+              <span class="lang-en">Tsinghua University</span>
+              <span class="lang-zh" style="display:none;">清华大学</span>
+            </div>
+          </div>
+          <span class="award-year">2024</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2026 Boyan Liu · <span class="lang-en">Built with</span><span class="lang-zh" style="display:none;">构建于</span> <a href="https://jekyllrb.com" target="_blank">Jekyll</a></p>
+    </footer>
+
+  </main>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()" title="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

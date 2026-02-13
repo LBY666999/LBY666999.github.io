@@ -1,0 +1,44 @@
+# Site Settings
+title: "刘博研 | Academic Homepage"
+description: "刘博研的学术主页 - 清华大学公共管理学院博士研究生"
+url: "" # e.g., https://yourusername.github.io
+baseurl: "" # e.g., /academic-homepage if not using user page
+repository: "" # e.g., yourusername/yourusername.github.io
+
+# Author Information
+author:
+  name_en: "Boyan Liu"
+  name_zh: "刘博研"
+  title_en: "Ph.D. Student in Public Administration"
+  title_zh: "公共管理学博士研究生"
+  affiliation_en: "School of Public Policy and Management, Tsinghua University"
+  affiliation_zh: "清华大学公共管理学院"
+  email: "liuboyan999@gmail.com"
+  google_scholar: "" # your Google Scholar ID
+  orcid: "" # your ORCID
+  github: "" # your GitHub username
+  twitter: "" # your Twitter handle
+  linkedin: "" # your LinkedIn username
+  researchgate: "" # your ResearchGate profile
+  semantic_scholar: "" # your Semantic Scholar ID
+  avatar: "/assets/images/profile.jpg"
+
+# Build Settings
+markdown: kramdown
+highlighter: rouge
+permalink: pretty
+
+# Plugins (GitHub Pages supported)
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Exclude from build
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+  - node_modules
+  - vendor
+  - preview.html

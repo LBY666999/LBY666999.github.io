@@ -1,0 +1,60 @@
+# Publication List
+# Add your publications here. Each entry supports both English and Chinese.
+# Fields: title, authors, venue, year, type (conference/journal/preprint),
+#         links (paper, code, slides, video, bibtex), highlight (true/false),
+#         note_en, note_zh (optional notes like "Best Paper Award")
+
+- title_en: "How Can the Policy Implementation of Inefficient Construction Land Reduction in Shanghai Be Effective: A 'Decision-Implementation' Consensus Analysis Framework"
+  title_zh: "上海市低效建设用地减量化政策执行何以有效——一个"决策—执行"共识分析框架"
+  authors: "周小平, <strong>刘博研</strong>, 谷晓坤"
+  venue_en: "China Land Science, 2025, 39(05): 37-47+80"
+  venue_zh: "《中国土地科学》, 2025, 39(05): 37-47+80"
+  year: 2025
+  type: "journal"
+  highlight: true
+  links:
+    paper: ""
+
+- title_en: "Transformation Process and Dynamic Mechanism of Peri-urban Villages Based on Actor-Network Theory: A Case Study of Xiantan Village, Zhejiang Province"
+  title_zh: "基于行动者网络理论的大城市周边乡村转型过程与动力机制——以浙江省仙潭村为例"
+  authors: "周小平, 姬林, 谷晓坤, 等"
+  venue_en: "Areal Research and Development, 2025, 44(01): 151-157"
+  venue_zh: "《地域研究与开发》, 2025, 44(01): 151-157"
+  year: 2025
+  type: "journal"
+  highlight: false
+  links:
+    paper: ""
+
+- title_en: "How Does Comprehensive Land Consolidation Promote Urban-Rural Integration: A New Perspective Based on Urban-Rural Partnership"
+  title_zh: "全域土地综合整治如何促进城乡融合——基于城乡合作伙伴关系新视角的思考"
+  authors: "谷晓坤, <strong>刘博研</strong>, 甄奚, 等"
+  venue_en: "Modern Urban Research, 2024, (11): 24-31"
+  venue_zh: "《现代城市研究》, 2024, (11): 24-31"
+  year: 2024
+  type: "journal"
+  highlight: true
+  links:
+    paper: ""
+
+- title_en: "Influencing Mechanism and Governance Countermeasures of Idle Homestead Revitalization in Urban Suburbs: A Case Study of Three Typical Villages in the Yangtze River Delta Urban Agglomeration"
+  title_zh: "城市周边闲置宅基地盘活利用影响机制及治理对策——基于长三角城市群三个典型乡村的案例分析"
+  authors: "周小平, <strong>刘博研</strong>, 谷晓坤, 时怡纯, 赵格睿"
+  venue_en: "China Land Science, 2022, 36(10): 109-118"
+  venue_zh: "《中国土地科学》, 2022, 36(10): 109-118"
+  year: 2022
+  type: "journal"
+  highlight: true
+  links:
+    paper: ""
+
+- title_en: "Governance of Inefficient Industrial Land Reduction in Shanghai Based on 'Context-Structure-Behavior-Outcome' Analysis"
+  title_zh: "基于"情境—结构—行为—结果"分析的上海市低效工业用地减量化治理"
+  authors: "谷晓坤, 周小平, <strong>刘博研</strong>, 等"
+  venue_en: "Journal of Natural Resources, 2022, 37(06): 1413-1424"
+  venue_zh: "《自然资源学报》, 2022, 37(06): 1413-1424"
+  year: 2022
+  type: "journal"
+  highlight: true
+  links:
+    paper: ""

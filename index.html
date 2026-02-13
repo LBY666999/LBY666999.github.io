@@ -1,0 +1,330 @@
+---
+layout: default
+---
+
+<!-- ============================================
+     About Section
+     ============================================ -->
+<section id="about" class="section">
+  <h2 class="section-title">
+    <span class="title-icon"><i class="fas fa-user"></i></span>
+    <span class="lang-en">About Me</span>
+    <span class="lang-zh" style="display:none;">关于我</span>
+  </h2>
+  <div class="about-content">
+    <div class="lang-en">
+      <p>
+        I am a Ph.D. student in Public Administration at the
+        <strong>School of Public Policy and Management, Tsinghua University</strong>,
+        advised by <a href="#">Prof. Zhao Jing</a>. My research interests include
+        <strong>land policy</strong>, <strong>public policy analysis</strong>,
+        and <strong>policy process theory</strong>.
+      </p>
+      <p>
+        Previously, I received my B.S. degree in Public Administration from
+        <strong>Beijing Normal University</strong> in 2024, where I was advised by
+        <a href="#">Prof. Zhou Xiaoping</a>. I also served as a research intern at
+        the <strong>Ministry of Emergency Management</strong>, where I engaged in
+        international comparative studies on emergency management.
+      </p>
+      <p>
+        I am passionate about advancing evidence-based public governance and
+        improving policy effectiveness. Feel free to reach out if you are interested
+        in collaboration!
+      </p>
+    </div>
+    <div class="lang-zh" style="display:none;">
+      <p>
+        我是<strong>清华大学公共管理学院</strong>的博士研究生，
+        导师为<a href="#">赵静长聘副教授</a>。我的研究方向包括
+        <strong>土地政策</strong>、<strong>公共政策分析</strong>和<strong>政策过程理论</strong>。
+      </p>
+      <p>
+        此前，我于2024年在<strong>北京师范大学</strong>获得公共管理学学士学位，
+        导师为<a href="#">周小平教授</a>。我曾在<strong>应急管理部</strong>担任研究实习生，
+        从事应急管理国际比较研究。
+      </p>
+      <p>
+        我致力于推进循证公共治理，提升政策效能。
+        如果您对合作感兴趣，欢迎随时联系我！
+      </p>
+    </div>
+    <div class="about-highlights">
+      <span class="highlight-tag">
+        <span class="lang-en">Land Policy</span>
+        <span class="lang-zh" style="display:none;">土地政策</span>
+      </span>
+      <span class="highlight-tag">
+        <span class="lang-en">Public Policy</span>
+        <span class="lang-zh" style="display:none;">公共政策</span>
+      </span>
+      <span class="highlight-tag">
+        <span class="lang-en">Rural Governance</span>
+        <span class="lang-zh" style="display:none;">乡村治理</span>
+      </span>
+      <span class="highlight-tag">
+        <span class="lang-en">Policy Process</span>
+        <span class="lang-zh" style="display:none;">政策过程</span>
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     News Section
+     ============================================ -->
+<section id="news" class="section fade-in">
+  <h2 class="section-title">
+    <span class="title-icon"><i class="fas fa-newspaper"></i></span>
+    <span class="lang-en">News</span>
+    <span class="lang-zh" style="display:none;">最新动态</span>
+  </h2>
+  <ul class="news-list">
+    {% for item in site.data.news %}
+    <li class="news-item">
+      <span class="news-date">{{ item.date }}</span>
+      <span class="news-content">
+        <span class="lang-en">{{ item.content_en }}</span>
+        <span class="lang-zh" style="display:none;">{{ item.content_zh }}</span>
+      </span>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<!-- ============================================
+     Publications Section
+     ============================================ -->
+<section id="publications" class="section fade-in">
+  <h2 class="section-title">
+    <span class="title-icon"><i class="fas fa-book"></i></span>
+    <span class="lang-en">Publications</span>
+    <span class="lang-zh" style="display:none;">发表论文</span>
+  </h2>
+
+  <!-- Filters -->
+  <div class="pub-filters">
+    <button class="pub-filter active" onclick="filterPublications('all')">
+      <span class="lang-en">All</span>
+      <span class="lang-zh" style="display:none;">全部</span>
+    </button>
+    <button class="pub-filter" onclick="filterPublications('conference')">
+      <span class="lang-en">Conference</span>
+      <span class="lang-zh" style="display:none;">会议</span>
+    </button>
+    <button class="pub-filter" onclick="filterPublications('journal')">
+      <span class="lang-en">Journal</span>
+      <span class="lang-zh" style="display:none;">期刊</span>
+    </button>
+    <button class="pub-filter" onclick="filterPublications('preprint')">
+      <span class="lang-en">Preprint</span>
+      <span class="lang-zh" style="display:none;">预印本</span>
+    </button>
+  </div>
+
+  <!-- Publication List -->
+  <div class="pub-list">
+    {% for pub in site.data.publications %}
+    <div class="pub-item {% if pub.highlight %}highlight{% endif %}" data-type="{{ pub.type }}">
+      <span class="pub-year-badge">{{ pub.year }}</span>
+      <span class="pub-type-badge {{ pub.type }}">{{ pub.type }}</span>
+
+      {% if pub.note_en %}
+      <br>
+      <span class="pub-note">
+        <i class="fas fa-star" style="font-size: 0.65rem;"></i>
+        <span class="lang-en">{{ pub.note_en }}</span>
+        <span class="lang-zh" style="display:none;">{{ pub.note_zh }}</span>
+      </span>
+      {% endif %}
+
+      <h3 class="pub-title">
+        <span class="lang-en">{{ pub.title_en }}</span>
+        <span class="lang-zh" style="display:none;">{{ pub.title_zh }}</span>
+      </h3>
+      <p class="pub-authors">{{ pub.authors }}</p>
+      <p class="pub-venue">
+        <span class="lang-en">{{ pub.venue_en }}</span>
+        <span class="lang-zh" style="display:none;">{{ pub.venue_zh }}</span>
+      </p>
+
+      <div class="pub-links">
+        {% if pub.links.paper and pub.links.paper != "" %}
+        <a href="{{ pub.links.paper }}" class="pub-link" target="_blank">
+          <i class="fas fa-file-pdf"></i> Paper
+        </a>
+        {% endif %}
+        {% if pub.links.code and pub.links.code != "" %}
+        <a href="{{ pub.links.code }}" class="pub-link" target="_blank">
+          <i class="fab fa-github"></i> Code
+        </a>
+        {% endif %}
+        {% if pub.links.slides and pub.links.slides != "" %}
+        <a href="{{ pub.links.slides }}" class="pub-link" target="_blank">
+          <i class="fas fa-presentation"></i> Slides
+        </a>
+        {% endif %}
+        {% if pub.links.video and pub.links.video != "" %}
+        <a href="{{ pub.links.video }}" class="pub-link" target="_blank">
+          <i class="fas fa-video"></i> Video
+        </a>
+        {% endif %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<!-- ============================================
+     Research Section
+     ============================================ -->
+<section id="research" class="section fade-in">
+  <h2 class="section-title">
+    <span class="title-icon"><i class="fas fa-flask"></i></span>
+    <span class="lang-en">Research</span>
+    <span class="lang-zh" style="display:none;">研究方向</span>
+  </h2>
+  <div class="research-grid">
+    {% for area in site.data.research %}
+    <div class="research-card">
+      <div class="research-icon">
+        <i class="{{ area.icon }}"></i>
+      </div>
+      <h3>
+        <span class="lang-en">{{ area.title_en }}</span>
+        <span class="lang-zh" style="display:none;">{{ area.title_zh }}</span>
+      </h3>
+      <p>
+        <span class="lang-en">{{ area.description_en }}</span>
+        <span class="lang-zh" style="display:none;">{{ area.description_zh }}</span>
+      </p>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<!-- ============================================
+     Education Section
+     ============================================ -->
+<section id="education" class="section fade-in">
+  <h2 class="section-title">
+    <span class="title-icon"><i class="fas fa-graduation-cap"></i></span>
+    <span class="lang-en">Education</span>
+    <span class="lang-zh" style="display:none;">教育经历</span>
+  </h2>
+  <div class="timeline">
+    {% for edu in site.data.education %}
+    <div class="timeline-item">
+      <div class="timeline-year">{{ edu.year }}</div>
+      <div class="timeline-title">
+        <span class="lang-en">{{ edu.degree_en }}</span>
+        <span class="lang-zh" style="display:none;">{{ edu.degree_zh }}</span>
+      </div>
+      <div class="timeline-subtitle">
+        <span class="lang-en">{{ edu.institution_en }}</span>
+        <span class="lang-zh" style="display:none;">{{ edu.institution_zh }}</span>
+      </div>
+      {% if edu.advisor_en and edu.advisor_en != "" %}
+      <div class="timeline-description">
+        <span class="lang-en">{{ edu.advisor_en }}</span>
+        <span class="lang-zh" style="display:none;">{{ edu.advisor_zh }}</span>
+      </div>
+      {% endif %}
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<!-- ============================================
+     Experience Section
+     ============================================ -->
+<section id="experience" class="section fade-in">
+  <h2 class="section-title">
+    <span class="title-icon"><i class="fas fa-briefcase"></i></span>
+    <span class="lang-en">Experience</span>
+    <span class="lang-zh" style="display:none;">工作经历</span>
+  </h2>
+  <div class="timeline">
+    {% for exp in site.data.experience %}
+    <div class="timeline-item">
+      <div class="timeline-year">{{ exp.year }}</div>
+      <div class="timeline-title">
+        <span class="lang-en">{{ exp.role_en }}</span>
+        <span class="lang-zh" style="display:none;">{{ exp.role_zh }}</span>
+      </div>
+      <div class="timeline-subtitle">
+        <span class="lang-en">{{ exp.organization_en }}</span>
+        <span class="lang-zh" style="display:none;">{{ exp.organization_zh }}</span>
+      </div>
+      <div class="timeline-description">
+        <span class="lang-en">{{ exp.description_en }}</span>
+        <span class="lang-zh" style="display:none;">{{ exp.description_zh }}</span>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<!-- ============================================
+     Teaching Section
+     ============================================ -->
+<section id="teaching" class="section fade-in">
+  <h2 class="section-title">
+    <span class="title-icon"><i class="fas fa-chalkboard-teacher"></i></span>
+    <span class="lang-en">Teaching</span>
+    <span class="lang-zh" style="display:none;">教学经历</span>
+  </h2>
+  <div class="teaching-list">
+    {% for course in site.data.teaching %}
+    <div class="teaching-item">
+      <div class="teaching-info">
+        <h3>
+          <span class="lang-en">{{ course.course_en }}</span>
+          <span class="lang-zh" style="display:none;">{{ course.course_zh }}</span>
+        </h3>
+        <p>
+          <span class="lang-en">{{ course.role_en }} · {{ course.institution_en }}</span>
+          <span class="lang-zh" style="display:none;">{{ course.role_zh }} · {{ course.institution_zh }}</span>
+        </p>
+      </div>
+      <span class="teaching-semester">{{ course.semester }}</span>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<!-- ============================================
+     Awards Section
+     ============================================ -->
+<section id="awards" class="section fade-in">
+  <h2 class="section-title">
+    <span class="title-icon"><i class="fas fa-award"></i></span>
+    <span class="lang-en">Awards & Honors</span>
+    <span class="lang-zh" style="display:none;">获奖荣誉</span>
+  </h2>
+  <div class="awards-list">
+    {% for award in site.data.awards %}
+    <div class="award-item">
+      <div class="award-icon">
+        <i class="fas fa-trophy"></i>
+      </div>
+      <div class="award-info">
+        <div class="award-title">
+          <span class="lang-en">{{ award.title_en }}</span>
+          <span class="lang-zh" style="display:none;">{{ award.title_zh }}</span>
+        </div>
+        <div class="award-org">
+          <span class="lang-en">{{ award.organization_en }}</span>
+          <span class="lang-zh" style="display:none;">{{ award.organization_zh }}</span>
+        </div>
+      </div>
+      <span class="award-year">{{ award.year }}</span>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <p>&copy; {{ 'now' | date: '%Y' }} Boyan Liu · <span class="lang-en">Built with</span><span class="lang-zh" style="display:none;">构建于</span> <a href="https://jekyllrb.com" target="_blank">Jekyll</a></p>
+</footer>

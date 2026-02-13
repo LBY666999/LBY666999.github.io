@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+
+  {% seo %}
+</head>
+<body>
+
+  <!-- Language Toggle -->
+  <button class="lang-toggle" id="langToggle" onclick="toggleLanguage()" title="Switch Language">
+    <i class="fas fa-globe" style="margin-right: 4px; font-size: 0.75rem;"></i>
+    <span id="langLabel">中文</span>
+  </button>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-inner">
+      <!-- Profile -->
+      <div class="profile">
+        <div class="avatar-wrapper">
+          <img src="{{ site.author.avatar | relative_url }}" alt="{{ site.author.name_en }}" class="avatar" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect fill=%22%238b5cf6%22 width=%22100%22 height=%22100%22 rx=%2250%22/><text fill=%22white%22 font-size=%2236%22 x=%2250%25%22 y=%2255%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22Inter,sans-serif%22 font-weight=%22600%22>BL</text></svg>'">
+        </div>
+        <h1 class="name">
+          <span class="lang-en">{{ site.author.name_en }}</span>
+          <span class="lang-zh" style="display:none;">{{ site.author.name_zh }}</span>
+        </h1>
+        <p class="title-text">
+          <span class="lang-en">{{ site.author.title_en }}</span>
+          <span class="lang-zh" style="display:none;">{{ site.author.title_zh }}</span>
+        </p>
+        <p class="affiliation">
+          <span class="lang-en">{{ site.author.affiliation_en }}</span>
+          <span class="lang-zh" style="display:none;">{{ site.author.affiliation_zh }}</span>
+        </p>
+      </div>
+
+      <!-- Social Links -->
+      <div class="social-links">
+        {% if site.author.email %}
+        <a href="mailto:{{ site.author.email }}" title="Email"><i class="fas fa-envelope"></i></a>
+        {% endif %}
+        {% if site.author.google_scholar %}
+        <a href="https://scholar.google.com/citations?user={{ site.author.google_scholar }}" target="_blank" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+        {% endif %}
+        {% if site.author.orcid %}
+        <a href="https://orcid.org/{{ site.author.orcid }}" target="_blank" title="ORCID"><i class="ai ai-orcid"></i></a>
+        {% endif %}
+        {% if site.author.github %}
+        <a href="https://github.com/{{ site.author.github }}" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+        {% endif %}
+        {% if site.author.twitter %}
+        <a href="https://twitter.com/{{ site.author.twitter }}" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
+        {% endif %}
+        {% if site.author.linkedin %}
+        <a href="https://linkedin.com/in/{{ site.author.linkedin }}" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        {% endif %}
+        {% if site.author.researchgate %}
+        <a href="https://www.researchgate.net/profile/{{ site.author.researchgate }}" target="_blank" title="ResearchGate"><i class="ai ai-researchgate"></i></a>
+        {% endif %}
+        {% if site.author.semantic_scholar %}
+        <a href="https://www.semanticscholar.org/author/{{ site.author.semantic_scholar }}" target="_blank" title="Semantic Scholar"><i class="ai ai-semantic-scholar"></i></a>
+        {% endif %}
+      </div>
+
+      <!-- Navigation -->
+      <nav class="sidebar-nav">
+        <a href="#about" class="nav-link active" data-section="about">
+          <i class="fas fa-user"></i>
+          <span class="lang-en">About</span>
+          <span class="lang-zh" style="display:none;">关于我</span>
+        </a>
+        <a href="#news" class="nav-link" data-section="news">
+          <i class="fas fa-newspaper"></i>
+          <span class="lang-en">News</span>
+          <span class="lang-zh" style="display:none;">最新动态</span>
+        </a>
+        <a href="#publications" class="nav-link" data-section="publications">
+          <i class="fas fa-book"></i>
+          <span class="lang-en">Publications</span>
+          <span class="lang-zh" style="display:none;">发表论文</span>
+        </a>
+        <a href="#research" class="nav-link" data-section="research">
+          <i class="fas fa-flask"></i>
+          <span class="lang-en">Research</span>
+          <span class="lang-zh" style="display:none;">研究方向</span>
+        </a>
+        <a href="#education" class="nav-link" data-section="education">
+          <i class="fas fa-graduation-cap"></i>
+          <span class="lang-en">Education</span>
+          <span class="lang-zh" style="display:none;">教育经历</span>
+        </a>
+        <a href="#experience" class="nav-link" data-section="experience">
+          <i class="fas fa-briefcase"></i>
+          <span class="lang-en">Experience</span>
+          <span class="lang-zh" style="display:none;">工作经历</span>
+        </a>
+        <a href="#teaching" class="nav-link" data-section="teaching">
+          <i class="fas fa-chalkboard-teacher"></i>
+          <span class="lang-en">Teaching</span>
+          <span class="lang-zh" style="display:none;">教学经历</span>
+        </a>
+        <a href="#awards" class="nav-link" data-section="awards">
+          <i class="fas fa-award"></i>
+          <span class="lang-en">Awards</span>
+          <span class="lang-zh" style="display:none;">获奖荣誉</span>
+        </a>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- Mobile Header -->
+  <header class="mobile-header">
+    <button class="menu-toggle" id="menuToggle" onclick="toggleSidebar()">
+      <i class="fas fa-bars"></i>
+    </button>
+    <span class="mobile-title">
+      <span class="lang-en">{{ site.author.name_en }}</span>
+      <span class="lang-zh" style="display:none;">{{ site.author.name_zh }}</span>
+    </span>
+  </header>
+
+  <!-- Overlay for mobile menu -->
+  <div class="sidebar-overlay" id="sidebarOverlay" onclick="toggleSidebar()"></div>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    {{ content }}
+  </main>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()" title="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+</body>
+</html>
